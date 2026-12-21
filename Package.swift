@@ -11,7 +11,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0"),
-        .package(url: "https://github.com/newrelic/newrelic-ios-agent-spm.git", from: "7.7.10")
+        .package(url: "https://github.com/newrelic/newrelic-ios-agent-spm.git", from: "7.7.11")
     ],
     targets: [
         .target(
