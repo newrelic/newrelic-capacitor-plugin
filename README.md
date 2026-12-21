@@ -20,14 +20,39 @@ NewRelic Plugin for ionic Capacitor. This plugin uses native New Relic Android a
 * Collect Background Events when the app is in the background
 
 ## Current Support:
-- Android API 24+
+
+> ### ⚠️ Capacitor 9 support (plugin 2.0.0): breaking change
+>
+> Version **2.0.0** adds support for **Capacitor 9** and requires it. It does not work with Capacitor 8 or earlier. If your app is not on Capacitor 9 yet, stay on the 1.x releases of this plugin.
+>
+> To use 2.0.0 your app must:
+> - Use Capacitor 9 (`@capacitor/core` >= 9.0.0).
+> - Target iOS 16 or later.
+> - Target Android API 26 (minSdk) or later.
+> - Build with the Capacitor 9 Android toolchain: Android Gradle Plugin (AGP) 9, Gradle 9 and JDK 21.
+
+- Capacitor:
+
+  | Plugin Version | Supported Capacitor Version |
+  | :--- | :--- |
+  | >= 2.0.0 | Capacitor 9 |
+  | 1.x | Capacitor 8 and earlier |
+
+- Android:
+
+  | Plugin Version | Minimum Android API Level |
+  | :--- | :--- |
+  | >= 2.0.0 | API 26+ |
+  | 1.x | API 24+ |
+
 - iOS:
 
-  | Agent Version | Minimum iOS Version |
+  | Plugin Version | Minimum iOS Version |
   | :--- | :--- |
   | < 1.5.12 | iOS 10+ |
   | 1.5.12 – 1.5.16 | iOS 16+ |
-  | >= 1.6.0 | iOS 15+ |
+  | 1.6.x | iOS 15+ |
+  | >= 2.0.0 | iOS 16+ |
 
 - Depends on New Relic iOS/XCFramework and Android agents
 

@@ -1,4 +1,22 @@
 # Changelog
+## 2.0.0
+
+> ### ⚠️ IMPORTANT: Breaking Change — Capacitor 9 required
+>
+> This release adds support for Capacitor 9 and **requires** it. It is not compatible with Capacitor 8 or earlier.
+>
+> **Action Required:** upgrade your app to Capacitor 9 before updating to this version. If you are not ready to upgrade, stay on the 1.x releases of this plugin.
+
+## Improvements
+
+- Added Capacitor 9 support on iOS and Android. The `@capacitor/core` peer dependency is now `>=9.0.0`.
+
+## Breaking Changes
+
+- Android: the plugin now builds with Android Gradle Plugin 9.4.1 and Gradle 9.8.2, and your app needs the Capacitor 9 Android toolchain (AGP 9, Gradle 9 and JDK 21). Minimum Android API level (`minSdk`) is now 26 (was 24). This also fixes the build failure on AGP 9, which no longer supports `proguard-android.txt`; the plugin now uses `proguard-android-optimize.txt`.
+- iOS: the minimum iOS version is now 16 (was 15). The Swift Package Manager manifest depends on Capacitor 9 (`ionic-team/capacitor` from 9.0.0).
+
+
 ## 1.6.16
 
 ## Improvements
